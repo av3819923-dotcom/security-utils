@@ -8,7 +8,6 @@ from utils import (
     encrypt_decrypt_string
 )
 
-
 # Очистка консоли
 def clear_screen():
     os.system('cls' if os.name == 'nt' else 'clear')
@@ -159,7 +158,6 @@ def log_analysis_menu():
     print("\nПримеры лог-файлов:")
     print("test.log (если файл в той же папке)")
     print("C:\\Windows\\System32\\LogFiles\\... (системные логи)")
-    print("access.log, error.log (веб-серверы)")
 
     file_path = input("\nВведите путь к лог-файлу: ").strip()
 
@@ -435,7 +433,7 @@ def main():
             print_header()
         else:
             print("Ошибка: выберите пункт от 0 до 5")
-            input("\nНажмите Enter для продолжения...")
+            input("\nНажмите ENTER для продолжения...")
             clear_screen()
             print_header()
 
@@ -448,7 +446,7 @@ if __name__ == "__main__":
         sys.exit(0)
     except Exception as e:
         print(f"\nНеожиданная ошибка: {e}")
-        input("Нажмите Enter для выхода...")
+        input("Нажмите ENTER для выхода...")
         sys.exit(1)
 
 

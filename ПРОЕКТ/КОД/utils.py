@@ -8,6 +8,9 @@ def generate_password(length=12, use_digits=True, use_special=True):
     if length < 8 or length > 64:
         raise ValueError("Длина пароля должна быть от 8 до 64 символов")
         # Базовый набор символов - буквы
+
+    breakpoint()
+
     chars = string.ascii_letters
     # Цифры
     if use_digits:
@@ -16,6 +19,9 @@ def generate_password(length=12, use_digits=True, use_special=True):
     # спец символы
     if use_special:
         chars += "!@#$%^&*()_+-=[]{}|;:,.<>?"
+
+    breakpoint()
+
     password_chars = []
     if use_digits:
         password_chars.append(random.choice(string.digits))
@@ -24,6 +30,9 @@ def generate_password(length=12, use_digits=True, use_special=True):
     # Добираем
     remaining_length = length - len(password_chars)
     password_chars.extend(random.choice(chars) for _ in range(remaining_length))
+
+    breakpoint()
+
     # рандомайзер
     random.shuffle(password_chars)
 

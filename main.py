@@ -1,10 +1,4 @@
-﻿#!/usr/bin/env python3
-"""
-Мини-набор утилит безопасности
-Главное меню программы
-"""
-
-import security_functions
+﻿import security_functions
 
 def main():
     print("=" * 50)

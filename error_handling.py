@@ -1,9 +1,4 @@
-﻿"""
-Обработка ошибок для утилит безопасности
-"""
-
-def handle_file_error(func):
-    """Декоратор для обработки ошибок файлов"""
+﻿def handle_file_error(func):
     def wrapper(*args, **kwargs):
         try:
             return func(*args, **kwargs)
